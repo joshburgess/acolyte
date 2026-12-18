@@ -31,11 +31,11 @@ library
     , spire                      >= 0.1  && < 0.2
     , spire-grpc                 >= 0.1  && < 0.2
     , http-core                  >= 0.1  && < 0.2
-    , aeson                      >= 2.1  && < 2.3
+    , aeson                      >= 2.1  && < 2.4
     , bytestring                 >= 0.11 && < 0.13
     , text                       >= 2.0  && < 2.2
     , http-types                 >= 0.12 && < 0.13
-    , QuickCheck                 >= 2.14 && < 2.17
+    , QuickCheck                 >= 2.14 && < 2.20
 
   hs-source-dirs: src
   default-language: GHC2024
@@ -77,7 +77,7 @@ test-suite spec
     , spire-grpc                 >= 0.1  && < 0.2
     , spire-server               >= 0.1  && < 0.2
     , http-core                  >= 0.1  && < 0.2
-    , aeson                      >= 2.1  && < 2.3
+    , aeson                      >= 2.1  && < 2.4
     , bytestring                 >= 0.11 && < 0.13
     , text                       >= 2.0  && < 2.2
     , http-types                 >= 0.12 && < 0.13

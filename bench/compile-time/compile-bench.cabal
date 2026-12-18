@@ -13,7 +13,7 @@ common shared
       base                       >= 4.20 && < 5
     , text                       >= 2.0  && < 2.2
     , bytestring                 >= 0.11 && < 0.13
-    , aeson                      >= 2.1  && < 2.3
+    , aeson                      >= 2.1  && < 2.4
 
 common acolyte-deps
   import: shared

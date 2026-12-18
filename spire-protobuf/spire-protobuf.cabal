@@ -55,7 +55,7 @@ library
       base         >= 4.20 && < 5
     , bytestring   >= 0.11 && < 0.13
     , text         >= 2.0  && < 2.2
-    , containers   >= 0.6  && < 0.8
+    , containers   >= 0.6  && < 0.9
 
   hs-source-dirs: src
   default-language: GHC2024
@@ -81,7 +81,7 @@ test-suite spec
     , spire-protobuf
     , bytestring   >= 0.11 && < 0.13
     , text         >= 2.0  && < 2.2
-    , containers   >= 0.6  && < 0.8
+    , containers   >= 0.6  && < 0.9
     , process      >= 1.6  && < 1.8
 
 test-suite properties
@@ -101,7 +101,7 @@ test-suite properties
     , hedgehog     >= 1.4  && < 1.8
     , bytestring   >= 0.11 && < 0.13
     , text         >= 2.0  && < 2.2
-    , containers   >= 0.6  && < 0.8
+    , containers   >= 0.6  && < 0.9
 
 source-repository head
   type:     git

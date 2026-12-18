@@ -24,6 +24,6 @@ executable grpc-demo
     , http-core
     , acolyte-grpc
     , acolyte-openapi
-    , aeson                      >= 2.1  && < 2.3
+    , aeson                      >= 2.1  && < 2.4
     , bytestring                 >= 0.11 && < 0.13
     , text                       >= 2.0  && < 2.2

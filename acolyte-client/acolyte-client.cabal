@@ -31,12 +31,12 @@ library
       base                    >= 4.20 && < 5
     , acolyte-core            >= 0.1  && < 0.2
     , http-core               >= 0.1  && < 0.2
-    , aeson                   >= 2.1  && < 2.3
+    , aeson                   >= 2.1  && < 2.4
     , bytestring              >= 0.11 && < 0.13
     , text                    >= 2.0  && < 2.2
     , http-types              >= 0.12 && < 0.13
     , http-client             >= 0.7  && < 0.8
-    , http-client-tls         >= 0.3  && < 0.4
+    , http-client-tls         >= 0.3  && < 0.5
 
   hs-source-dirs: src
   default-language: GHC2024
@@ -80,7 +80,7 @@ test-suite spec
     , acolyte-client          >= 0.1  && < 0.2
     , acolyte-core            >= 0.1  && < 0.2
     , http-core               >= 0.1  && < 0.2
-    , aeson                   >= 2.1  && < 2.3
+    , aeson                   >= 2.1  && < 2.4
     , bytestring              >= 0.11 && < 0.13
     , text                    >= 2.0  && < 2.2
     , http-types              >= 0.12 && < 0.13

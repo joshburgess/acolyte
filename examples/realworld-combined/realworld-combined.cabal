@@ -37,9 +37,9 @@ executable realworld-combined
     , acolyte-core
     , acolyte-server
     , http-core
-    , aeson                      >= 2.1  && < 2.3
+    , aeson                      >= 2.1  && < 2.4
     , bytestring                 >= 0.11 && < 0.13
     , text                       >= 2.0  && < 2.2
     , http-types                 >= 0.12 && < 0.13
-    , containers                 >= 0.6  && < 0.8
+    , containers                 >= 0.6  && < 0.9
     , time                       >= 1.12 && < 1.15
